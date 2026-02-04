@@ -1,0 +1,85 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+#app {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.title {
+    font-weight: bold;
+}
+
+.timer-box {
+    border-radius: 25px;
+    padding: 40px 40px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: fit-content;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 0 auto;
+}
+
+#time {
+    font-size: 8rem;
+    margin: 0;
+    color: white;
+}
+
+.time-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    padding-left: 40px;
+}
+
+.time-button {
+    width: 75px;
+    height: 75px;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.time-button h1 {
+    margin: 0;
+    font-size: 2rem;
+    margin-top: -1px;
+}
+
+.ctrl-button {
+    width: 150px;
+    height: 75px;
+    border: none;
+    color: white;
+}
+
+.work-background {
+    background-color: #194885;
+}
+
+.work-button {
+    background-color: #215FB0;
+}
+
+.break-background {
+    background-color: #4A0000;
+}
+
+.break-button {
+    background-color: #800000;
+}

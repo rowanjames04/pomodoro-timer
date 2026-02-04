@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pomodoro Timer</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <div class="container d-flex align-items-center flex-column text-white">
+            <div class="lead">
+                <h2 class="display-2 title">Pomodoro Timer</h2>
+            </div>
+            <div class="interval-indicators d-flex justify-content-center py-3">
+                <h3 class="mx-3">Work Intervals: <span id="work-interval">0</span></h3>
+                <h3 class="mx-3">Breaks Completed: <span id="break-interval">0</span></h3>
+            </div>
+            <div class="Timer py-4 my-2">
+                <div id="timer-box" class="timer-box">
+                    <h2 id="time" class="display-1">25:00</h2>
+                    <div class="time-buttons">
+                        <button id="increase-time" class="btn btn-lg time-button">+</button>
+                        <button id="decrease-time" class="btn btn-lg time-button">−</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="Ctrl py-3 d-flex justify-content-around">
+            <button id="start-button" class="btn btn-lg ctrl-button mx-2">Start</button>
+            <button id="pause-button" class="btn btn-lg ctrl-button mx-2">Pause</button>
+            <button id="reset-button" class="btn btn-lg ctrl-button mx-2">Reset</button>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/howler/2.2.4/howler.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
